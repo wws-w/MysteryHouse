@@ -1,0 +1,15 @@
+# ===== Portfolio: scripts only =====
+*
+
+!.gitignore
+!README.md
+
+!Assets/
+!Assets/**/
+
+# Keep only scripts
+!Assets/Scripts/
+!Assets/Scripts/**
+
+# Keep meta files for scripts
+!Assets/Scripts/**/*.meta
